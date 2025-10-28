@@ -48,11 +48,11 @@ Handled full integration — from configuring Cashfree APIs and webhook validati
 ### 🏗️ Architecture Diagram  
 
 **[ React Frontend ]**
-**↓**
+↓
 **[ Express Backend ]**
-**↓**
+↓
 **[ Cashfree Payment API ↔ Webhook Validation ]**
-**↓**
+↓
 **[ Google Sheets Logging via API ]**
 
 
